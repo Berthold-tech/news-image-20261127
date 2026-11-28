@@ -4,7 +4,7 @@
 // front page (42 stories across 10 regions and 23 fields, 13 scene
 // illustrations drawn in code, a giant serif date masthead, a PLACE · FIELD
 // label + status pill + named sources on every pictured story, a numbers
-// strip, a UTC timeline, a map with numbered pins, a date check and an
+// side panel, a UTC timeline, a map with numbered pins, a date check and an
 // editor's check). This program copies entry.png to /output/entry.png byte-for-byte, then verifies
 // the copy (byte length and sha256) so a truncated or corrupted write is
 // caught instead of silently submitted. No network, standard library only.
