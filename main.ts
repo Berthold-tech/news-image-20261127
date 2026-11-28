@@ -1,9 +1,11 @@
 // news-image-20261127 — sum up Friday 27 November 2026's world news in one image.
 //
 // The image is built ahead of time and committed as entry.png: a newspaper
-// front page (42 stories across 10 regions, 13 illustrations drawn in code,
-// a numbers strip, a UTC timeline, a map with numbered pins, a date check,
-// sources). This program copies entry.png to /output/entry.png byte-for-byte, then verifies
+// front page (42 stories across 10 regions and 23 fields, 13 scene
+// illustrations drawn in code, a giant serif date masthead, a PLACE · FIELD
+// label + status pill + named sources on every pictured story, a numbers
+// strip, a UTC timeline, a map with numbered pins, a date check and an
+// editor's check). This program copies entry.png to /output/entry.png byte-for-byte, then verifies
 // the copy (byte length and sha256) so a truncated or corrupted write is
 // caught instead of silently submitted. No network, standard library only.
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
